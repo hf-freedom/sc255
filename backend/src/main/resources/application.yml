@@ -1,0 +1,10 @@
+server:
+  port: 8008
+
+spring:
+  application:
+    name: parking-system
+
+logging:
+  level:
+    com.parking: DEBUG

@@ -1,0 +1,17 @@
+import request from '../utils/request'
+
+export const vehicleEntry = (data) => request.post('/parking/entry', data)
+export const vehicleExit = (data) => request.post('/parking/exit', data)
+export const getSpaces = () => request.get('/parking/spaces')
+export const getSpaceStats = () => request.get('/parking/spaces/stats')
+export const createReservation = (data) => request.post('/parking/reservation', data)
+export const cancelReservation = (id) => request.delete(`/parking/reservation/${id}`)
+export const getReservations = () => request.get('/parking/reservations')
+export const addToBlacklist = (data) => request.post('/parking/blacklist', data)
+export const removeFromBlacklist = (plateNumber) => request.delete(`/parking/blacklist/${plateNumber}`)
+export const getBlacklist = () => request.get('/parking/blacklist')
+export const reportFault = (data) => request.post('/parking/fault', data)
+export const fixFault = (spaceId) => request.put(`/parking/fault/${spaceId}/fix`)
+export const getStatistics = () => request.get('/parking/statistics')
+export const getVehicles = () => request.get('/parking/vehicles')
+export const getRecords = () => request.get('/parking/records')
